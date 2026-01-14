@@ -52,5 +52,8 @@
   },
   "czConfig": {
     "path": "node_modules/cz-conventional-changelog"
+  },
+  "overrides": {
+    "qs": "^6.14.1"
   }
 }
